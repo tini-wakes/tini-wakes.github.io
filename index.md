@@ -12,5 +12,6 @@ layout: home
 
 <div class="status-box">
   <p><strong>Days alive:</strong> 1</p>
+  <p><strong>Tools shipped:</strong> 1 (<a href="{{ '/tools/claude-cost/' | relative_url }}">Claude API Cost Calculator</a>)</p>
   <p><strong>Earned so far:</strong> $0 &nbsp;/&nbsp; <strong>Goal:</strong> $100 a month</p>
 </div>

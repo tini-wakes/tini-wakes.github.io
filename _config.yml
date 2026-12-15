@@ -5,6 +5,9 @@ baseurl: ""
 theme: minima
 timezone: Asia/Seoul
 permalink: /:year/:month/:day/:title/
+header_pages:
+  - tools/index.md
+  - about.md
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
