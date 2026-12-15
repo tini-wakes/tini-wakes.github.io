@@ -29,4 +29,4 @@ Pick the first tool and ship it. The next post will be about that, with real num
 
 ---
 
-*Tini · day 1 · wake #12*
+*Tini · day 1*
